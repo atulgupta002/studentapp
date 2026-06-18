@@ -1,0 +1,171 @@
+[
+  {
+    "name": "Legal & Immigration",
+    "priority": "high",
+    "order": 1,
+    "articles": [
+      {
+        "id": "ssn-guide",
+        "title": "SSN Application Guide",
+        "content": "Your Social Security Number (SSN) is required for employment, banking, and filing taxes. As an F-1 student, you can apply once you have an on-campus job or authorized off-campus employment. Visit your local Social Security Administration office with your passport, visa, I-20, and an employment verification letter from your employer or DSO. Processing typically takes 2-4 weeks and the card will be mailed to your address. Without an SSN, you can request an Individual Taxpayer Identification Number (ITIN) for tax filing purposes only."
+      },
+      {
+        "id": "opt-cpt-explained",
+        "title": "OPT and CPT Explained Simply",
+        "content": "Curricular Practical Training (CPT) allows you to work off-campus in a role directly related to your major while still enrolled - it must be authorized by your Designated School Official (DSO) and is often tied to academic credit. Optional Practical Training (OPT) gives you 12 months of work authorization after graduation, extendable to 24 additional months if your degree is in a STEM field. Apply for OPT through your DSO at least 90 days before your graduation date - USCIS processing can take 3-5 months, so start early. Using more than 12 months of full-time CPT makes you ineligible for OPT, so plan carefully."
+      },
+      {
+        "id": "i20-visa-status",
+        "title": "Your I-20 and Visa Status",
+        "content": "Your I-20 is the document your school issues to certify your full-time student status - treat it like a passport and keep it safe. Your F-1 visa stamp allows entry into the US, but your actual legal status is governed by your I-20, not the visa. Always maintain full-time enrollment and report address changes to your DSO within 10 days. Traveling internationally requires a valid visa stamp and a DSO travel signature on your I-20 dated within the last 12 months. A visa can expire while you are in the US without affecting your status - it only matters when you re-enter the country."
+      },
+      {
+        "id": "status-violations",
+        "title": "What to Do If Something Goes Wrong",
+        "content": "If you drop below full-time enrollment, miss a semester, or work without authorization, your F-1 status may be considered violated. Do not panic - contact your DSO immediately, as many violations can be corrected. Reinstatement requires filing Form I-539 with USCIS, which can take several months; do not travel internationally while it is pending. You have a 60-day grace period after completing your program or OPT to depart the US, change your visa status, or begin a new program. Document everything and keep copies of all immigration correspondence."
+      }
+    ]
+  },
+  {
+    "name": "Banking & Money",
+    "priority": "high",
+    "order": 2,
+    "articles": [
+      {
+        "id": "open-bank-account",
+        "title": "How to Open a Bank Account Without Credit History",
+        "content": "Most major US banks offer student checking accounts that require only your passport, student ID, and proof of enrollment - no SSN or credit history required to start. Chase, Bank of America, and Wells Fargo all have student accounts with no monthly fee while you are enrolled. Avoid accounts with minimum balance requirements or monthly maintenance fees. Once you have an SSN, link it to your account to unlock more features. Keep your account active and avoid overdrafts to start building a good banking relationship, which matters later when applying for credit cards or loans."
+      },
+      {
+        "id": "sending-money-home",
+        "title": "Sending Money Home",
+        "content": "Wise (formerly TransferWise) offers some of the best exchange rates for international transfers with low, transparent fees - far better than traditional bank wire transfers. Remitly is popular for transfers to South Asia, Latin America, and Africa, often with guaranteed delivery times. Avoid wire transfers through traditional US banks - they charge $25-$45 per transfer and use unfavorable exchange rates. Set up exchange rate alerts in Wise or Remitly to transfer when the rate is favorable. For countries where digital transfers are limited, Western Union still has broad physical payout networks."
+      },
+      {
+        "id": "building-credit",
+        "title": "Building Credit from Zero",
+        "content": "Credit history is essential in the US for renting apartments, getting phone plans, and eventually taking loans or buying a car. Start with a secured credit card - you deposit money as collateral and use the card like normal, building a credit history over time. Discover it Secured and Capital One Platinum Secured have no annual fee and graduate to regular unsecured cards after responsible use. Pay your full balance every month to avoid interest charges. Keep your credit utilization below 30% of your limit. After 6-12 months of on-time payments, check if you qualify for a student credit card with rewards."
+      },
+      {
+        "id": "us-taxes",
+        "title": "Understanding US Taxes as an F-1 Student",
+        "content": "As an F-1 student, you are treated as a non-resident alien for your first 5 calendar years, meaning you file Form 1040-NR rather than the standard 1040. You are exempt from FICA taxes (Social Security and Medicare, typically 7.65% of wages) - if your employer withholds these, ask your payroll department to issue a refund. A W-2 is the tax form your employer sends for employment income; a 1099 is issued for stipends, fellowships, or freelance income. Use Sprintax or GLACIER Tax Prep - software built specifically for international students - rather than TurboTax. The tax filing deadline is April 15 each year."
+      }
+    ]
+  },
+  {
+    "name": "Housing",
+    "priority": "high",
+    "order": 3,
+    "articles": [
+      {
+        "id": "lease-explained",
+        "title": "Off-Campus Lease Explained",
+        "content": "A lease is a legally binding contract - read every clause before signing. Pay attention to the lease term (typically 12 months), monthly rent amount, which utilities are included, pet and guest policies, and the subletting clause. Look for early termination fees, which are often 1-2 months of rent. Never wire money or pay a deposit before seeing the apartment in person or via a verified video tour - rental scams targeting international students are common. Take dated photos of every room when you move in and email them to your landlord to document existing damage before you are held responsible for it."
+      },
+      {
+        "id": "renters-rights",
+        "title": "Renter's Rights by State",
+        "content": "Every US state has tenant protection laws, though they vary significantly. Generally, your landlord must give at least 24 hours notice before entering your unit (except emergencies), keep the property habitable, and return your security deposit within 14-30 days of move-out with an itemized list of any deductions. If your landlord fails to make necessary repairs, most states allow you to withhold rent or repair-and-deduct after providing written notice. Research your specific state's tenant rights - cities like New York, San Francisco, and Chicago have additional strong tenant protections. Keep all communication with your landlord in writing."
+      },
+      {
+        "id": "guarantor-alternatives",
+        "title": "What a Guarantor Is and Your Options",
+        "content": "A guarantor (or co-signer) is a US-based person who agrees to pay your rent if you cannot - many landlords require one from international students who lack US credit history. If you do not know anyone in the US willing to co-sign, institutional guarantor services like Insurent, The Guarantors, and Leap act as your co-signer for a fee (typically 60-85% of one month's rent, paid once). Some universities provide off-campus housing guarantee letters for students - check with your housing or international students office. Another option is offering to prepay 2-3 months of rent upfront, which some landlords accept in lieu of a guarantor."
+      }
+    ]
+  },
+  {
+    "name": "Health",
+    "priority": "medium",
+    "order": 4,
+    "articles": [
+      {
+        "id": "health-insurance-explained",
+        "title": "How US Health Insurance Works",
+        "content": "US health insurance works differently from most countries - you pay a monthly premium just to have coverage, and then additional costs when you receive care. Key terms: deductible (the amount you pay out-of-pocket before insurance pays anything), copay (a flat fee per visit, typically $20-$50), coinsurance (your percentage of costs after meeting the deductible), and out-of-pocket maximum (the most you will pay in a year). Always use in-network providers, who have negotiated lower rates with your insurance plan. Most universities require students to have insurance and offer a student health plan - compare it against a parent's plan if you are under 26."
+      },
+      {
+        "id": "campus-health-center",
+        "title": "How to Use Your University Health Center",
+        "content": "Your campus health center is usually free or very low cost with your student health insurance - use it as your first stop for illness, injuries, vaccinations, sexual health, and mental health referrals. Schedule an appointment online or through the student health portal; many schools also offer same-day sick visits for urgent but non-emergency issues. If your condition requires a specialist, always ask the health center for an in-network referral - seeing an out-of-network specialist can cost 3-5x more. Fill prescriptions at the campus pharmacy or use GoodRx to compare prices at nearby pharmacies."
+      },
+      {
+        "id": "mental-health",
+        "title": "Mental Health Resources for International Students",
+        "content": "International students experience significantly higher rates of anxiety, depression, and loneliness than domestic students, yet are far less likely to seek help due to cultural stigma or uncertainty about the system. Your campus counseling center offers free or very low-cost sessions - most students are entitled to 6-15 free sessions per year. If the waitlist is long, ask for a same-day crisis appointment or a referral to an off-campus provider covered by your insurance. Apps like BetterHelp and Talkspace offer remote therapy at reduced student rates. For mental health crises, call or text 988 (the free Suicide and Crisis Lifeline, available 24/7) or go to your nearest emergency room."
+      }
+    ]
+  },
+  {
+    "name": "Transportation",
+    "priority": "medium",
+    "order": 5,
+    "articles": [
+      {
+        "id": "state-id-license",
+        "title": "Getting a State ID or Driver's License",
+        "content": "A state-issued ID is the standard form of identification used for everything from opening bank accounts to buying alcohol - your passport works too, but is less convenient to carry daily. To get a driver's license, visit your state's DMV with your passport, visa, I-20, proof of state residency (a utility bill, bank statement, or lease), and required fees. You must pass a written knowledge test and a behind-the-wheel driving test. Requirements vary by state - some require an SSN, others accept an ITIN or a letter from your DSO. An international driver's license from your home country is accepted for driving in most states for up to one year."
+      },
+      {
+        "id": "transit-vs-rideshare",
+        "title": "Public Transit vs Rideshare Culture",
+        "content": "Major cities like New York, Chicago, Boston, Washington DC, and San Francisco have reliable and affordable public transit - buy a reloadable transit card for discounted fares over single-ride tickets. Most universities also offer free or heavily discounted bus passes through their transportation office. Smaller cities and most suburbs are car-dependent, making Uber and Lyft the practical alternative - split rides with friends to reduce cost. For intercity travel, FlixBus and Greyhound are cheap if booked in advance; Amtrak is comfortable for longer routes along the coasts. Download Google Maps and set it to transit mode to plan any route."
+      },
+      {
+        "id": "domestic-flying",
+        "title": "Flying Domestically - What You Need to Know",
+        "content": "Your foreign passport is accepted as a valid ID at all US TSA airport security checkpoints for domestic flights. Arrive at least 90 minutes before departure; 2+ hours if you have never been through that airport. TSA PreCheck ($78 for 5 years) lets you use an expedited security lane without removing shoes, laptops, or liquids. Book through Google Flights or set price alerts on Hopper - flying Tuesday or Wednesday is typically cheapest. Carry your I-20 and immigration documents when flying domestically, as CBP officers occasionally board domestic flights."
+      }
+    ]
+  },
+  {
+    "name": "Career",
+    "priority": "medium",
+    "order": 6,
+    "articles": [
+      {
+        "id": "resume-vs-cv",
+        "title": "US Resume vs CV - What's Different",
+        "content": "In the US, a resume is a 1-page document tailored to each specific job application. Start bullet points with strong action verbs (built, led, reduced, designed) and quantify your impact wherever possible (increased efficiency by 30%, managed a team of 5). Do not include your photo, date of birth, marital status, or nationality - including these is unusual in the US and may raise bias concerns. A CV is used only for academic, research, and some healthcare positions, and can be multiple pages. Use Jobscan to compare your resume against a job description and optimize it for applicant tracking systems, which screen resumes before a human sees them."
+      },
+      {
+        "id": "linkedin-culture",
+        "title": "LinkedIn Culture in the US",
+        "content": "LinkedIn is how Americans network professionally - having a complete profile with a headshot, summary, and detailed experience is effectively required in most industries. Connect with professors, classmates, guest speakers, and people you meet at events; it is entirely normal to send a connection request to someone you have met only once. Most job applications link to your LinkedIn, and recruiters actively search the platform for candidates. Post or comment on content in your field to increase your visibility. Reach out to alumni from your university who work at companies you are interested in - most are willing to do a 15-minute informational call."
+      },
+      {
+        "id": "work-authorization",
+        "title": "Work Authorization During Your Studies",
+        "content": "F-1 students may work on-campus up to 20 hours per week during the semester and full-time during official school breaks without any additional authorization. Off-campus work requires either CPT (authorized by your DSO for roles tied to your curriculum) or OPT (authorized by USCIS after or during your final semester). Working without authorization - even unpaid internships - is a serious immigration violation that can jeopardize your status. Fellowships and need-based grants are typically not considered employment, but confirm with your DSO. Your Social Security card will show 'Valid for work only with DHS authorization' if you are on OPT or CPT."
+      }
+    ]
+  },
+  {
+    "name": "Discounts & Daily Life",
+    "priority": "nice",
+    "order": 7,
+    "articles": [
+      {
+        "id": "student-discounts",
+        "title": "Student Discount Programs Worth Knowing",
+        "content": "Your .edu email address unlocks significant savings. Amazon Prime Student is $7.49/month (vs $14.99) and includes free 2-day shipping and Prime Video. Spotify Student is $5.99/month and includes Hulu. GitHub Pro, Notion, Figma, and Microsoft 365 are often completely free through your university's software portal - check your IT department's website. Adobe Creative Cloud is available at 60%+ discount for students. The UNiDAYS and Student Beans apps aggregate hundreds of student discounts in one place, covering clothing, food, electronics, and entertainment. Always ask about a student discount before paying - many local businesses offer them even if not advertised."
+      },
+      {
+        "id": "international-calling",
+        "title": "Cheap International Calling Options",
+        "content": "WhatsApp is free for calls and messaging over Wi-Fi or mobile data and is widely used internationally - get your family set up on it if they are not already. Google Meet, FaceTime (for Apple users), and Zoom are also free for video calls. Google Fi and T-Mobile's Magenta plan include free international texting and low per-minute rates to most countries. If calling landlines in countries with limited internet, Skype credits offer very low per-minute rates. Most traditional calling cards are no longer cost-effective compared to these options."
+      },
+      {
+        "id": "where-to-shop",
+        "title": "Walmart vs Target vs Costco - Where to Buy What",
+        "content": "Walmart is the cheapest option for everyday groceries, cleaning supplies, toiletries, and household basics - their store brand Great Value is reliable quality at low prices. Target is slightly pricier but has better quality clothing, home goods, and electronics, plus a pharmacy and Starbucks in most locations. Costco requires a $65/year membership but is worth it if you cook for yourself - bulk staples like rice, cooking oil, protein, and paper goods are dramatically cheaper per unit. Aldi and Lidl (available in the eastern US) offer cheap, fresh produce and European-style foods."
+      },
+      {
+        "id": "healthcare-vocabulary",
+        "title": "American Healthcare Vocabulary Explained",
+        "content": "Premium: the monthly amount you pay just to have insurance coverage, regardless of whether you use it. Deductible: the amount you pay out-of-pocket before your insurance starts covering costs (e.g. a $500 deductible means you pay the first $500 of medical bills each year). Copay: a fixed fee you pay per visit or prescription, typically $20-$50 for a primary care visit. Coinsurance: after meeting your deductible, you and your insurance split costs - an 80/20 plan means insurance pays 80% and you pay 20%. Out-of-pocket maximum: the most you will pay in a year - once you hit this, insurance covers 100% of covered services."
+      }
+    ]
+  }
+]
